@@ -36,8 +36,8 @@ const HIGHLIGHTS = [
   {
     emoji: "&#129361;",
     img: "/images/food-greek-salad.jpg",
-    name: "Greek Salad",
-    desc: "Mixed greens, black olives, goat cheese spheres, cherry tomatoes & walnuts.",
+    name: "Ensalada del Wey",
+    desc: "Lettuce, cucumber, red onion, tomato & goat cheese balls wrapped in walnuts.",
     tagKey: "nemboFit" as const,
     accent: "#3d8a3d",
   },

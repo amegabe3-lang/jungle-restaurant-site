@@ -42,7 +42,7 @@ const PM_TEASERS = [
   "Los Señores Tacos — Land",
   "La Trufada",
   "Filadeli Roll",
-  "El Cuadrilatero",
+  "Picaña de la Jungla",
 ];
 
 function ServicePanel({
