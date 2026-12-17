@@ -1,7 +1,7 @@
 /* ════════════════════════════════════════════════════════
    THE JUNGLE WEY — Menu data
    Source of truth: client PDFs (TJW original/תפריטים MENU)
-   · AM  = "MENU AM TJW JUN 26"        (breakfast/brunch, 08:00–15:00)
+   · AM  = "MENU AM ESPAÑOL DIC 26"    (breakfast/brunch, 08:00–15:00)
    · PM  = "ESPAÑOL MENU V1 COMIDA DIC 26" (dinner, 15:01–23:00)
    · Drinks = "ESPAÑOL BEBIDAS MENU DIC 26" + "CARTA DE VINOS DIC 26" (Dec 2026)
    All prices in Mexican pesos (MXN).
@@ -159,22 +159,22 @@ export const AM_FOOD: MenuCategory[] = [
     ],
   },
   {
-    id: "wraps",
-    label: "Wraps",
-    labelEs: "Wraps",
-    emoji: "🌯",
+    id: "pita",
+    label: "Pita Pocket",
+    labelEs: "Pita Pocket",
+    emoji: "🥙",
     items: [
+      {
+        name: "El César",
+        price: "$200",
+        desc: "Homemade pita bread filled with lettuce, chicken, bacon, parmesan, and homemade Caesar dressing.",
+        descEs: "Pan pita hecho en casa, relleno con lechuga, pollo, tocino, parmesano y aderezo césar casero.",
+      },
       {
         name: "El Revuelto",
         price: "$190",
-        desc: "Flour tortilla filled with scrambled eggs, spinach, cheese, avocado, and turkey ham.",
-        descEs: "Tortilla de harina rellena con huevo revuelto con espinaca, queso mozzarella, aguacate y jamón de pavo.",
-      },
-      {
-        name: "El Burger",
-        price: "$240",
-        desc: "Flour tortilla stuffed with ground beef, guacamole, lettuce, onion, cheddar cheese & house dressing. Served with French fries.",
-        descEs: "Hamburguesa hecha wrap: tortilla de harina rellena con carne molida, guacamole, lechuga, cebolla, queso cheddar y aderezo de la casa. Con papas a la francesa.",
+        desc: "Homemade pita bread filled with scrambled eggs with spinach, mozzarella cheese, avocado, and turkey ham.",
+        descEs: "Pan pita hecho en casa, relleno con huevo revuelto con espinaca, queso mozarella, aguacate y jamón de pavo.",
       },
     ],
   },
