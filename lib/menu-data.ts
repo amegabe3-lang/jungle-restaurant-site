@@ -2,8 +2,8 @@
    THE JUNGLE WEY — Menu data
    Source of truth: client PDFs (TJW original/תפריטים MENU)
    · AM  = "MENU AM TJW JUN 26"        (breakfast/brunch, 08:00–15:00)
-   · PM  = "MENU COMIDAS TJW MARZO 26" (dinner, 15:01–23:00)
-   · Drinks = "MENU BEBIDAS TJW MARZO 26" (newest drinks card)
+   · PM  = "ESPAÑOL MENU V1 COMIDA DIC 26" (dinner, 15:01–23:00)
+   · Drinks = "ESPAÑOL BEBIDAS MENU DIC 26" + "CARTA DE VINOS DIC 26" (Dec 2026)
    All prices in Mexican pesos (MXN).
 ════════════════════════════════════════════════════════ */
 
@@ -105,7 +105,7 @@ export const AM_FOOD: MenuCategory[] = [
     items: [
       {
         name: "Los Señores Tacos — Land",
-        price: "$230",
+        price: "$260",
         desc: "Wood-fired picanha barbacoa, slow-cooked for 6 hours, served on handmade blue corn tortillas. (3 pieces)",
         descEs: "De la tierra: barbacoa de picaña sellada a la leña, cocida a fuego lento por 6 horas, servida en tortillas de maíz azul hechas a mano. (3 piezas)",
         badge: "signature",
@@ -113,7 +113,7 @@ export const AM_FOOD: MenuCategory[] = [
       },
       {
         name: "Los Señores Tacos — Sea",
-        price: "$210",
+        price: "$230",
         desc: "Garlic shrimp on a bed of guacamole, served on handmade blue corn tortillas. (3 pieces)",
         descEs: "Del mar: camarones al ajillo en espejo de guacamole, servidos en tortillas de maíz azul hechas a mano. (3 piezas)",
         badge: "mustTry",
@@ -223,7 +223,7 @@ export const AM_FOOD: MenuCategory[] = [
       },
       {
         name: "Chocolate Mousse",
-        price: "$130",
+        price: "$150",
         desc: "Rich chocolate mousse.",
         descEs: "Mousse de chocolate.",
       },
@@ -237,7 +237,7 @@ export const AM_FOOD: MenuCategory[] = [
       },
       {
         name: "Pan de Elote",
-        price: "$120",
+        price: "$130",
         desc: "Mexican corn bread, made in-house.",
         descEs: "Pan de elote hecho en casa.",
       },
@@ -257,7 +257,7 @@ export const PM_FOOD: MenuCategory[] = [
     items: [
       {
         name: "Guacamole",
-        price: "$150",
+        price: "$160",
         desc: "Avocado, tomato, onion, lime, and a pinch of salt and pepper.",
         descEs: "Aguacate, jitomate, cebolla, limón y un toque de sal y pimienta.",
       },
@@ -268,12 +268,6 @@ export const PM_FOOD: MenuCategory[] = [
         descEs: "Fish sticks acompañados con papas a la francesa y salsa tártara.",
         badge: "fanFav",
         img: "/images/food-fish.jpg",
-      },
-      {
-        name: "Los Anillos de la Mafia",
-        price: "$190",
-        desc: "Battered calamari rings served with tartar sauce.",
-        descEs: "Aros de calamar capeados, acompañados con salsa tártara.",
       },
       {
         name: "Elote con Flow",
@@ -289,11 +283,34 @@ export const PM_FOOD: MenuCategory[] = [
         badge: "mustTry",
       },
       {
-        name: "Tiradito Cuadril",
-        price: "$260",
-        desc: "Grilled picanha slices over ponzu sauce and avocado cream.",
-        descEs: "Láminas de picaña a la parrilla en salsa ponzu y cremoso de aguacate.",
-        badge: "premium",
+        name: "Tostada Picaña",
+        price: "$140",
+        desc: "Handmade blue corn tortilla with slices of picanha aguachile, avocado cream, and pickled onion.",
+        descEs: "Tortilla de maíz azul hecha a mano con láminas de aguachile de picaña, cremoso de aguacate y cebolla encurtida.",
+      },
+      {
+        name: "Tostada Palmar",
+        price: "$120",
+        desc: "Handmade blue corn tortilla with shrimp aguachile, avocado, and pickled onion.",
+        descEs: "Tortilla de maíz azul hecha a mano con aguachile de camarón, aguacate y cebolla encurtida.",
+      },
+      {
+        name: "Verduras Tempura",
+        price: "$180",
+        desc: "Cauliflower, red onion, zucchini, and carrot in tempura batter, with our house dipping sauces.",
+        descEs: "Coliflor, cebolla morada, calabaza italiana y zanahoria capeadas tempura con salsitas de la casa.",
+      },
+      {
+        name: "Las Croquets",
+        price: "$200",
+        desc: "Croquettes filled with potato and our picanha barbacoa.",
+        descEs: "Croquetas rellenas de papa y nuestra barbacoa de picaña.",
+      },
+      {
+        name: "La Fritanga",
+        price: "$220",
+        desc: "The fried trilogy to share: mini orders of veggie tempura, picanha croquettes, and sweet potato fries.",
+        descEs: "La trilogía de fritura para compartir: mini órdenes de tempura de verduras, croquetas de picaña y papas de camote.",
       },
     ],
   },
@@ -305,32 +322,26 @@ export const PM_FOOD: MenuCategory[] = [
     items: [
       {
         name: "Caesar Salad",
-        price: "$220",
+        price: "$230",
         desc: "Grilled chicken, crispy bacon, on romaine lettuce leaves, house Caesar dressing, and shaved parmesan.",
         descEs: "Pollo a la plancha, tocino crujiente sobre hojas de lechuga orejona, aderezo césar hecho en casa y láminas de parmesano.",
       },
       {
-        name: "Greek Salad",
+        name: "Ensalada del Wey",
         price: "$180",
-        desc: "Mixed greens, black olives, goat cheese spheres, cucumber slices, cherry tomatoes, walnuts, and house vinaigrette.",
-        descEs: "Mix de verdes, aceitunas negras, esferas de queso de cabra, láminas de pepino, tomates cherry, nueces y vinagreta de la casa.",
-        extra: "Add chicken +$40",
-        extraEs: "Agrégale pollo +$40",
+        desc: "Lettuce leaves, cucumber slices, red onion, tomato, and goat cheese balls wrapped in walnuts.",
+        descEs: "Hojas de lechuga, láminas de pepino, cebolla morada, jitomate y bolitas de queso de cabra envueltas en nueces.",
+        extra: "Add protein: chicken +$40 · shrimp +$30",
+        extraEs: "Agrégale proteína: pollo +$40 · camarón +$30",
         img: "/images/food-greek-salad.jpg",
       },
       {
-        name: "Tropicool Salad",
+        name: "Ensalada Thai",
         price: "$180",
-        desc: "Mixed greens, cucumber slices, cherry tomatoes, seasonal fruit, and tzatziki.",
-        descEs: "Mix de verdes, láminas de pepino, tomate cherry, fruta de temporada y tzatziki.",
-        extra: "Add chicken +$40",
-        extraEs: "Agrégale pollo +$40",
-      },
-      {
-        name: "Cauli Power",
-        price: "$180",
-        desc: "Grilled cauliflower slices on a bed of romesco sauce.",
-        descEs: "Láminas de coliflor a la parrilla en un espejo de salsa romesco.",
+        desc: "Rice noodle salad with crunchy vegetables and a Thai peanut sauce.",
+        descEs: "Ensalada con fideos de arroz, vegetales crujientes y una salsa tailandesa de cacahuate.",
+        extra: "Add protein: chicken +$40 · shrimp +$30",
+        extraEs: "Agrégale proteína: pollo +$40 · camarón +$30",
       },
     ],
   },
@@ -360,7 +371,7 @@ export const PM_FOOD: MenuCategory[] = [
       },
       {
         name: "Filadeli Roll",
-        price: "$180",
+        price: "$220",
         desc: "Philadelphia cheese, cucumber, carrot, avocado, shrimp, and chaya leaf — lovingly wrapped in rice paper.",
         descEs: "Queso philadelphia, pepino, zanahoria, aguacate, camarón y hoja de chaya, envuelto con amor en hoja de arroz.",
         badge: "signature",
@@ -375,37 +386,39 @@ export const PM_FOOD: MenuCategory[] = [
     emoji: "🔥",
     items: [
       {
-        name: "El Cuadrilatero",
-        price: "$399",
-        desc: "Grilled picanha served over mashed potatoes, sweet potato sticks, and mushroom gravy.",
-        descEs: "Picaña a la parrilla en espejo de puré de papa, bastones de camote y gravy de champiñones.",
+        name: "Picaña de la Jungla",
+        price: "$499",
+        desc: "Grilled picanha over mashed potatoes, grilled vegetables, and barbecue gravy.",
+        descEs: "Picaña a la parrilla en espejo de puré de papa, verduras a la parrilla y gravy de barbacoa.",
         badge: "premium",
         img: "/images/food-picanha-plate.jpg",
       },
       {
         name: "Pollo Olímpico",
-        price: "$220",
+        price: "$240",
         desc: "Herb-marinated grilled chicken skewers, served with tzatziki and a bed of fresh greens.",
         descEs: "Brochetas de pollo adobado a las finas hierbas, acompañadas con tzatziki y ensalada de hojas verdes.",
       },
       {
         name: "Ramen del Mar",
-        price: "$240",
+        price: "$260",
         desc: "Our take on ramen: rice noodles, miso paste, our magical broth, breaded shrimp, egg, corn, mushrooms, and spinach.",
         descEs: "Nuestra versión de ramen, con fideos de arroz, pasta miso, caldito mágico, camarón empanizado, huevo, elote, champiñones y espinaca.",
       },
       {
         name: "Barba-Ramen",
-        price: "$260",
+        price: "$290",
         desc: "Our take on ramen: rice noodles, miso paste, our magical broth, soy-marinated egg, scallions, and our famous picanha barbacoa.",
         descEs: "Nuestra versión de ramen, con fideos de arroz, pasta miso, caldito mágico, huevo encurtido en soya, cebollín y nuestra famosa barbacoa de picaña.",
         badge: "signature",
       },
       {
         name: "Las Orejonas",
-        price: "$360",
+        price: "$390",
         desc: "Argentinian-style milanesa, served with fries, salad and grandma’s home-made chimichurri. Recommended for two — but go for it solo if you dare!",
         descEs: "Milanesa estilo argentino, servida con papas fritas, ensalada y el chimi casero de la abuela. Si te animas solo, date. Pero lo recomendamos para 2 personas.",
+        extra: "Napolitana (fresh tomato sauce, mozzarella & oregano) or Fugazzeta (mozzarella & caramelized onion) · A caballo: add 2 eggs +$30",
+        extraEs: "Napolitana (salsa de tomate fresca, mozzarella y orégano) o Fugazzeta (mozzarella y cebolla caramelizada) · A caballo: agrégale 2 huevos +$30",
         badge: "forTwo",
       },
     ],
@@ -418,13 +431,13 @@ export const PM_FOOD: MenuCategory[] = [
     items: [
       {
         name: "La Bacon",
-        price: "$210",
+        price: "$240",
         desc: "Homemade bun, Angus beef, crispy bacon, manchego cheese, tomato, lettuce, and red onion.",
         descEs: "Pan hecho en casa, carne angus artesanal, tocino crujiente, queso manchego, jitomate, lechuga y cebolla morada.",
       },
       {
         name: "La Trufada",
-        price: "$220",
+        price: "$230",
         desc: "Homemade bun, Angus beef, truffle mayo, mushrooms, manchego cheese, and crispy onion.",
         descEs: "Pan hecho en casa, carne angus artesanal, mayonesa de trufas, champiñones, queso manchego y cebolla crispy.",
         badge: "signature",
@@ -432,11 +445,11 @@ export const PM_FOOD: MenuCategory[] = [
       },
       {
         name: "La Smash",
-        price: "$199",
+        price: "$210",
         desc: "Homemade bun, double beef slider with cheddar and American cheese, lettuce, and pickles.",
         descEs: "Pan hecho en casa, doble slider de carne angus artesanal, queso cheddar y americano, lechuga y pepinillos.",
-        extra: "All served with house fries · swap for sweet potato fries +$25",
-        extraEs: "Con papas a la francesa hechas en casa · cámbialas por papas de camote +$25",
+        extra: "All served with house fries · swap for sweet potato fries +$35",
+        extraEs: "Con papas a la francesa hechas en casa · cámbialas por papas de camote +$35",
       },
     ],
   },
@@ -448,7 +461,7 @@ export const PM_FOOD: MenuCategory[] = [
     items: [
       {
         name: "Los Señores Tacos — Land",
-        price: "$230",
+        price: "$260",
         desc: "Wood-fired picanha barbacoa, slow-cooked for 6 hours, served on handmade blue corn tortillas. (3 pieces) · A caballo: add 2 eggs +$20",
         descEs: "De la tierra: barbacoa de picaña sellada a la leña, cocida a fuego lento por 6 horas, servida en tortillas de maíz azul hechas a mano. (3 piezas) · A caballo: agrégale 2 huevos +$20",
         badge: "signature",
@@ -456,7 +469,7 @@ export const PM_FOOD: MenuCategory[] = [
       },
       {
         name: "Los Señores Tacos — Sea",
-        price: "$210",
+        price: "$230",
         desc: "Garlic shrimp on a bed of guacamole, served on handmade blue corn tortillas. (3 pieces)",
         descEs: "Del mar: camarones al ajillo en espejo de guacamole, servidos en tortillas de maíz azul hechas a mano. (3 piezas)",
         img: "/images/food-shrimp-tacos.jpg",
@@ -464,15 +477,15 @@ export const PM_FOOD: MenuCategory[] = [
       },
       {
         name: "Las Quekas",
-        price: "$180",
+        price: "$190",
         desc: "Blue corn quesadillas with chaya leaf, filled with ajillo shrimp (2), huitlacoche (2), or mixtas (2). Served with mini guacamole.",
         descEs: "Quesadillas de maíz azul con hoja de chaya, rellenas de camarón al ajillo (2), huitlacoche (2) o mixtas (2). Se acompañan con mini guacamole.",
       },
       {
-        name: "Las Keto-Quekas",
-        price: "$230",
-        desc: "Mozzarella cheese crusts filled with our slow-cooked picanha barbacoa. (2 pieces)",
-        descEs: "Costras de queso mozzarella rellenas de nuestra barbacoa de picaña. (2 piezas)",
+        name: "Las Super-Quekas",
+        price: "$280",
+        desc: "Two mozzarella cheese crusts filled with our picanha barbacoa over two handmade blue corn tortillas, with pico de gallo and serrano chili.",
+        descEs: "Dos costras de queso mozzarella rellenas de nuestra barbacoa de picaña sobre dos tortillas de maíz azul hechas a mano, pico de gallo y chile serrano.",
         badge: "glutenFree",
       },
     ],
@@ -497,7 +510,7 @@ export const PM_FOOD: MenuCategory[] = [
       },
       {
         name: "Chocolate Mousse",
-        price: "$130",
+        price: "$150",
         desc: "Rich chocolate mousse.",
         descEs: "Mousse de chocolate.",
       },
@@ -511,7 +524,7 @@ export const PM_FOOD: MenuCategory[] = [
       },
       {
         name: "Pan de Elote",
-        price: "$120",
+        price: "$130",
         desc: "Mexican corn bread, made in-house.",
         descEs: "Pan de elote hecho en casa.",
       },
@@ -531,13 +544,13 @@ export const DRINKS: MenuCategory[] = [
     items: [
       {
         name: "El Spritz Franchute",
-        price: "$200",
+        price: "$230",
         desc: "St Germain, sparkling water, and prosecco.",
         descEs: "St Germain, agua mineral y prosecco.",
       },
       {
         name: "El Hipster Spritz",
-        price: "$180",
+        price: "$250",
         desc: "Matcha tea, sparkling water, Cointreau, and prosecco.",
         descEs: "Té de matcha, agua mineral, cointreau y prosecco.",
         img: "/images/drink-matcha-cocktail.jpg",
@@ -691,7 +704,7 @@ export const DRINKS: MenuCategory[] = [
     labelEs: "Lo Normalito",
     emoji: "🥤",
     items: [
-      { name: "Soft Drinks", price: "$40", desc: "Coca-Cola, Coca-Cola Light, Fanta and Sprite.", descEs: "Coca-Cola, Coca-Cola Light, Fanta y Sprite." },
+      { name: "Soft Drinks", price: "$50", desc: "Coca-Cola, Coca-Cola Light, Fanta and Sprite.", descEs: "Coca-Cola, Coca-Cola Light, Fanta y Sprite." },
       { name: "Sparkling Water", price: "$40" },
       { name: "Natural Water", price: "$40", desc: "Rompe olas, ½ liter.", descEs: "Rompe olas, ½ litro." },
       { name: "Lemonade / Orangeade", price: "$55", desc: "Natural or sparkling.", descEs: "Natural o mineral." },
@@ -714,7 +727,7 @@ export const DRINKS: MenuCategory[] = [
       { name: "Matcha Latte", price: "$60", desc: "Matcha tea with frothed milk. Hot or iced.", descEs: "Té de matcha con leche cremada. Frío o caliente.", badge: "fanFav" },
       { name: "Té", price: "$50", desc: "Ask for our selection. Hot or iced.", descEs: "Pregunta por nuestra variedad. Frío o caliente." },
       { name: "Leche Dorada", price: "$60", desc: "Milk, turmeric, cinnamon, ginger, and black pepper. Hot or iced.", descEs: "Leche, cúrcuma, canela, jengibre y pimienta negra. Frío o caliente." },
-      { name: "Extras", price: "+$15 / +$25", desc: "Plant-based milk +$15 (ask for options) · espresso shot +$25.", descEs: "Leche vegetal +$15 (pregunta por nuestra variedad) · shot de espresso +$25." },
+      { name: "Extras", price: "+$30 / +$50", desc: "Plant-based milk +$30 (ask for options) · espresso shot +$50.", descEs: "Leche vegetal +$30 (pregunta por nuestra variedad) · shot de espresso +$50." },
     ],
   },
   {
@@ -725,14 +738,14 @@ export const DRINKS: MenuCategory[] = [
     items: [
       { name: "Big Bottles (Caguamas)", price: "$150", desc: "Indio, Heineken, XX Lager.", descEs: "Indio, Heineken, XX Lager." },
       { name: "Superior — Big Bottle", price: "$120" },
-      { name: "Chelita", price: "$60", desc: "Amstel, Ultra, Heineken, Heineken Silver, Bohemia Cristal / Clara / Obscura, Indio, Tecate Light, XX Lager, XX Ambar, Heineken 00.", descEs: "Amstel, Ultra, Heineken, Heineken Silver, Bohemia Cristal / Clara / Obscura, Indio, Tecate Light, XX Lager, XX Ambar, Heineken 00." },
-      { name: "Panteón Craft Beer", price: "$120", desc: "Made in Mahahual — ask for our options.", descEs: "Made in Mahahual — pregunta por nuestra variedad.", badge: "mustTry" },
-      { name: "Michelada", price: "$35" },
-      { name: "Chelada", price: "$25" },
-      { name: "Ojo Rojo", price: "$50" },
+      { name: "Chelita", price: "$65", desc: "Heineken, Heineken Silver, Bohemia Cristal / Clara / Obscura, Heineken 00.", descEs: "Heineken, Heineken Silver, Bohemia Cristal / Clara / Obscura, Heineken 00." },
+      { name: "Chelita", price: "$60", desc: "Amstel, Ultra, Indio, Tecate Light, XX Lager, XX Ambar.", descEs: "Amstel, Ultra, Indio, Tecate Light, XX Lager, XX Ambar." },
+      { name: "Michelada", price: "$50" },
+      { name: "Chelada", price: "$35" },
+      { name: "Ojo Rojo", price: "$90" },
       {
         name: "Levanta Muertos",
-        price: "$80",
+        price: "$120",
         desc: "Ojo Rojo especial: spicy broth with dark sauces, clamato, a shrimp skewer with worm salt, and pickled cucumber.",
         descEs: "Ojo Rojo especial: caldito especial, salsas negras, clamato, brocheta con camaróncitos en sal de gusano y pepino encurtido.",
         badge: "signature",
@@ -751,10 +764,10 @@ export const DRINKS: MenuCategory[] = [
       { name: "Mezcalita", price: "$160" },
       { name: "Daiquiri", price: "$140" },
       { name: "Piña Colada", price: "$140" },
-      { name: "Gin Tonic", price: "$150" },
+      { name: "Gin Tonic", price: "$160" },
       { name: "Cuba Libre", price: "$140" },
-      { name: "Negroni", price: "$200" },
-      { name: "Aperol Spritz", price: "$180" },
+      { name: "Negroni", price: "$220" },
+      { name: "Aperol Spritz", price: "$200" },
     ],
   },
   {
@@ -763,10 +776,16 @@ export const DRINKS: MenuCategory[] = [
     labelEs: "Vinos",
     emoji: "🍷",
     items: [
-      { name: "Casa Madero 3V (México) — Tinto", price: "$990" },
-      { name: "Hormiga Negra (Argentina) — Malbec / Cabernet", price: "$500" },
-      { name: "Casa Madero 2V (México) — Blanco", price: "$750" },
-      { name: "Vino de la Casa", price: "$100 / $350", desc: "By the glass $100 · bottle $350. Ask for our selection.", descEs: "Por copa $100 · botella $350. Pregunta por nuestra variedad." },
+      { name: "Simplicity — by the glass", price: "$150", desc: "Chile · Central Valley · Sauvignon Blanc.", descEs: "Por copa · Chile · Valle Central · Sauvignon Blanc." },
+      { name: "Hormiga Negra Malbec — by the glass", price: "$150", desc: "Argentina · Mendoza · Malbec.", descEs: "Por copa · Argentina · Mendoza · Malbec." },
+      { name: "Donini", price: "$750", desc: "White · Italy · Delle Venezie · Pinot Grigio.", descEs: "Blanco · Italia · Delle Venezie · Pinot Grigio." },
+      { name: "Humo Blanco", price: "$1,050", desc: "White · Chile · Lolol Valley · Sauvignon Blanc · Organic.", descEs: "Blanco · Chile · Valle de Lolol · Sauvignon Blanc · Orgánico." },
+      { name: "Malbicho", price: "$950", desc: "Red · Argentina · Mendoza · Malbec.", descEs: "Tinto · Argentina · Mendoza · Malbec." },
+      { name: "Piedra Negra Alta Colección", price: "$1,100", desc: "Red · Argentina · Uco Valley, Chacayes · Malbec · Organic.", descEs: "Tinto · Argentina · Valle de Uco, Chacayes · Malbec · Orgánico." },
+      { name: "Zorzal Terroir Único", price: "$1,250", desc: "Red · Argentina · Uco Valley, Gualtallary · Cabernet Franc.", descEs: "Tinto · Argentina · Valle de Uco, Gualtallary · Cabernet Franc." },
+      { name: "La Mule — Coteaux Varois en Provence Rosé", price: "$1,250", desc: "Rosé · France · Provence · Grenache & Syrah.", descEs: "Rosado · Francia · Provenza · Grenache y Syrah." },
+      { name: "Jaume Serra Cava Brut", price: "$750", desc: "Sparkling · Spain · Catalonia · Macabeo, Xarel·lo & Parellada.", descEs: "Espumoso · España · Cataluña · Macabeo, Xarel·lo y Parellada." },
+      { name: "Jaume Serra Cava Brut Rosé", price: "$850", desc: "Sparkling · Spain · Catalonia · Trepat & Pinot Noir.", descEs: "Espumoso · España · Cataluña · Trepat y Pinot Noir." },
     ],
   },
 ];
